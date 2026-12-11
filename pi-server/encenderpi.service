@@ -1,0 +1,13 @@
+[Unit]
+Description=EncenderPi (Wake on LAN por HTTP)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=sebas
+ExecStart=/usr/bin/python3 /opt/encenderpi/encenderpi.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Encender PC</string>
+    <string name="widget_name">Encender PC</string>
+    <string name="widget_description">Enciende el PC con un toque y muestra si está prendido</string>
+</resources>
